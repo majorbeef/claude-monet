@@ -1,7 +1,7 @@
 {
   "name": "monet",
   "displayName": "Monet",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Engineering and team-decision skills, 18 role subagents, a session notebook that survives compaction, a .ledger task workbench, and a browser review page for Markdown documents.",
   "author": {
     "name": "crweidert"
